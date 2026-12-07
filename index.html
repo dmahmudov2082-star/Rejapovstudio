@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<title>Rejapov Study</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="shell">
+			<aside id="sb">
+				<div class="brand">
+					<div class="logo">R</div>
+					<span>Rejapov Study</span>
+				</div>
+				<nav id="nav"></nav>
+				<div class="foot">
+					<input class="srch" id="q" type="search" oninput="filt()" aria-label="Qidirish" />
+					<button class="btn" id="dbtn" onclick="document.getElementById('dn').showModal()"></button>
+					<div class="row">
+						<select id="lg" onchange="setLg(this.value)" aria-label="Til">
+							<option value="uz">O‘zbekcha</option>
+							<option value="ru">Русский</option>
+							<option value="en">English</option></select
+						><button class="btn alt" onclick="th()" aria-label="Mavzu" style="margin: 4px 0">🌓</button>
+					</div>
+				</div>
+			</aside>
+			<div class="ov" onclick="document.body.classList.remove('open')"></div>
+			<div style="flex: 1; min-width: 0">
+				<div class="top">
+					<button class="btn alt" style="margin: 0" onclick="document.body.classList.add('open')" aria-label="Menyu">☰</button
+					><b>Rejapov Study</b><button class="btn alt" style="margin: 0" onclick="th()" aria-label="Mavzu">🌓</button>
+				</div>
+				<main id="main"></main>
+			</div>
+		</div>
+		<dialog id="dn">
+			<h3>Donat</h3>
+			<p class="mut">Loyihani qo‘llab-quvvatlash uchun karta orqali yordam bering:</p>
+			<div class="cn" id="dc"></div>
+			<p id="do" class="mut"></p>
+			<a class="btn" id="dt" target="_blank" rel="noopener">Telegram</a
+			><button class="btn alt" onclick="document.getElementById('dn').close()">Yopish</button>
+		</dialog>
+		<script src="script.js"></script>
+	</body>
+</html>
